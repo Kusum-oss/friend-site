@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Can We Still Be Friends?</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            font-size: 18px;
+            margin: 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        #yesBtn {
+            background-color: black;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: grey;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Can we still be friends? 👉👈</h1>
+
+    <button class="btn" id="yesBtn" onclick="yesClicked()">Yes</button>
+    <button class="btn" id="noBtn">No</button>
+
+    <script>
+        const noBtn = document.getElementById("noBtn");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.floor(Math.random() * window.innerWidth);
+            const y = Math.floor(Math.random() * window.innerHeight);
+
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        });
+
+        function yesClicked() {
+            document.body.innerHTML = `
+                <h1 style="padding: 20px;">
+                I just needed some time to think about it.<br><br>
+                Asking me about being your friend was so quick that I couldn’t process it at that moment,<br><br>
+                but it feels like being friends with you is a good deal 🤝❤️
+                </h1>
+            `;
+        }
+    </script>
+
+</body>
+</html>
